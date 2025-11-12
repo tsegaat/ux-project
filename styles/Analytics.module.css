@@ -1,0 +1,345 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  padding: 2.5rem 2.5rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  flex: 1;
+  width: 100%;
+}
+
+.summaryGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+.summaryCard {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  border-left: 4px solid #667eea;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.summaryCard:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  transform: translateY(-4px);
+}
+
+.summaryCard.budget {
+  border-left-color: #3b82f6;
+}
+
+.summaryCard.spent {
+  border-left-color: #f59e0b;
+}
+
+.summaryCard.remaining {
+  border-left-color: #10b981;
+}
+
+.summaryCard.remaining.negative {
+  border-left-color: #ef4444;
+}
+
+.summaryCard.percentage {
+  border-left-color: #8b5cf6;
+}
+
+.cardLabel {
+  font-size: 0.85rem;
+  color: #999;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+
+.cardValue {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+.cardValue.gold {
+  color: #f59e0b;
+}
+
+.cardValue.green {
+  color: #10b981;
+}
+
+.cardValue.red {
+  color: #ef4444;
+}
+
+.cardValue.purple {
+  color: #8b5cf6;
+}
+
+.chartContainer {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  min-height: 450px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.chartTitle {
+  font-size: 1.3rem;
+  color: #2c3e50;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  align-self: flex-start;
+  width: 100%;
+  letter-spacing: -0.3px;
+}
+
+.categoryTable {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.categoryTable h3 {
+  margin: 0 0 2rem 0;
+  font-size: 1.3rem;
+  color: #2c3e50;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+}
+
+.tableRow {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.5fr;
+  gap: 1.5rem;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid #f0f0f0;
+  align-items: center;
+  transition: all 0.2s ease;
+}
+
+.tableRow:hover {
+  background-color: #f9fafc;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  margin: 0 -1rem;
+  padding: 1.25rem 1rem;
+}
+
+.tableRow.header {
+  background: linear-gradient(135deg, #f9fafc 0%, #f3f4f6 100%);
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  border-bottom: 2px solid #e0e7ff;
+}
+
+.tableRow:last-child {
+  border-bottom: none;
+}
+
+.categoryName {
+  color: #2c3e50;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.categoryAmount {
+  color: #ef4444;
+  font-weight: 700;
+  text-align: right;
+  font-size: 1.05rem;
+}
+
+.percentBarContainer {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.percentBar {
+  flex: 1;
+  height: 10px;
+  background: #e0e7ff;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.percentBarFill {
+  height: 100%;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  transition: width 0.3s ease;
+  border-radius: 5px;
+}
+
+.percentText {
+  font-size: 0.85rem;
+  color: #666;
+  font-weight: 700;
+  min-width: 45px;
+  text-align: right;
+}
+
+.insightsContainer {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.insightsContainer h3 {
+  margin: 0 0 2rem 0;
+  font-size: 1.3rem;
+  color: #2c3e50;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+}
+
+.insightItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+  padding: 1.5rem;
+  background: #f9fafc;
+  border-radius: 8px;
+  margin-bottom: 1.25rem;
+  border-left: 4px solid #667eea;
+  transition: all 0.3s ease;
+}
+
+.insightItem:hover {
+  transform: translateX(4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.insightItem:last-child {
+  margin-bottom: 0;
+}
+
+.insightItem.warning {
+  border-left-color: #f59e0b;
+  background: #fffbeb;
+}
+
+.insightItem.caution {
+  border-left-color: #ef4444;
+  background: #fef2f2;
+}
+
+.insightItem.success {
+  border-left-color: #10b981;
+  background: #f0fdf4;
+}
+
+.insightItem.info {
+  border-left-color: #3b82f6;
+  background: #eff6ff;
+}
+
+.insightEmoji {
+  font-size: 1.75rem;
+  min-width: 45px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.insightText {
+  flex: 1;
+  color: #2c3e50;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.insightText strong {
+  font-weight: 700;
+  color: #ef4444;
+}
+
+@media (max-width: 1024px) {
+  .summaryGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .container {
+    padding: 2rem 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 1.5rem 1rem;
+    gap: 1.5rem;
+  }
+
+  .summaryGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .chartContainer {
+    min-height: 300px;
+    padding: 1.5rem;
+  }
+
+  .categoryTable,
+  .insightsContainer {
+    padding: 1.5rem;
+  }
+
+  .tableRow {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .tableRow.header {
+    display: none;
+  }
+
+  .tableRow:not(.header) {
+    padding: 1.25rem;
+    background: #f9fafc;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    border: none;
+  }
+
+  .categoryAmount {
+    text-align: left;
+  }
+
+  .percentBarContainer {
+    margin-top: 0.75rem;
+  }
+
+  .cardValue {
+    font-size: 1.5rem;
+  }
+
+  .insightItem {
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .insightEmoji {
+    font-size: 1.25rem;
+    min-width: 35px;
+  }
+
+  .insightText {
+    font-size: 0.9rem;
+  }
+}
